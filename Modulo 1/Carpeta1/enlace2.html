@@ -1,0 +1,29 @@
+<!--USO DE LINK O HIPERVINCULOS-->
+<!DOCTYPE html>
+<html lang=""es>
+<head>
+        <meta charset="UTF-8">
+        <title>
+            ENLACES O HIPERVINCULOS
+        </title>
+</head>
+<body>
+    <a href="Ejercicio1.html"> Ejercicio 1 </a>
+    <br>
+    <a href="Carpeta1/enlace2.html"> Ejercicio 2  </a>
+</body>
+</html>
+
+    return "<a href="/acerca>"Acercaaaaa</a>"
+
+@app.route("/acerca")
+def acerca():
+    return "<h1>seccion acerca</h1>"
+app = Flask(__name__)
+@app.route("/")
+def inicio():
+    return "<a href="/acerca>"Acercaaaaa</a>"
+
+@app.route("/acerca")
+def acerca():
+    return "<h1>seccion acerca</h1>"
